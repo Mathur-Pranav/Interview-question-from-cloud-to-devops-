@@ -13,9 +13,9 @@ Jenkins is an open-source continuous integration software tool written in the Ja
 The Jenkins software enables developers to find and solve defects in a code base rapidly and to automate testing of their builds.
 
 ## Questions 3 What is Maven and what is Jenkins?
-Maven is a build tool, in short a successor of ant. It helps in build and version control. However,
-Jenkins is continuous integration system, where in maven is used for build.
-Jenkins can be used to automate the deployment process.
+• Maven: Apache Maven is a software build and project management tool that compiles source code, manages external dependencies, and packages applications.  
+• Jenkins: Jenkins is an open-source automation server used to implement Continuous Integration and Continuous Delivery (CI/CD) pipelines.  
+# • Key Difference: Maven defines how an individual project is built and packaged, while Jenkins automates when and where those builds, tests, and deployments run
 ## Questions 4 What is meant by continuous integration in Jenkins?
 Continuous integration is a process in which all development work is integrated as early as possible. The resulting artifacts are automatically created and tested. This process allows to identify errors as early as possible. Jenkins is a popular open source tool to perform continuous integration and build automation.
 ## Questions 5 Why do we use Jenkins with selenium?
