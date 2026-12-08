@@ -22,16 +22,16 @@ Continuous integration is a process in which all development work is integrated 
 Running Selenium tests in Jenkins allows you to run your tests every time your software changes and deploy the software to a new environment when the tests pass. Jenkins can schedule your tests to run at specific time.
 ### Jenkins CI CD Interview Questions 
 ## 6) What are CI Tools?
-Answer # Here is the list of the top 8 Continuous Integration tools:
-Jenkins
-TeamCity
-Travis CI
-Go CD
-Bamboo
-GitLab CI
-• CircleCI
-• Codeship
-Jenkins Pipeline Interview Questions
+Answer # Here is the list of the top 8 Continuous Integration tools:  
+Jenkins  
+TeamCity  
+Travis CI  
+Go CD  
+Bamboo  
+GitLab CI  
+CircleCI  
+ Codeship  
+# Jenkins Pipeline Interview Questions
 ## 7) What is a CI CD pipeline?
 Answer  A continuous integration and deployment pipeline (CD/CI) is such an important aspect of a software project. It saves a ton of manual, error-prone deployment work. It results in higher quality software for continuous integration, automated tests, and code metrics.
 ## 8) What is continuous integration and deployment?
