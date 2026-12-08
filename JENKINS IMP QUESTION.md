@@ -1,10 +1,10 @@
 ## Questions 1 What is Jenkins?
 
-Jenkins is an	Open source software
-Jenkins is an	Automation server
-Jenkins can	Help to automate the software development process.
-Jenkins can	Automate the process with continuous integration and facilitate technical aspects of continuous delivery.
-Jenkins has written in	Java
+Jenkins is an	Open source software  
+Jenkins is an	Automation server  
+Jenkins can	Help to automate the software development process.  
+Jenkins can	Automate the process with continuous integration and facilitate technical aspects of continuous delivery.  
+Jenkins has written in	Java  
 
 Jenkins is an open source automation server. Jenkins is a continuous integration tool developed in Java. Jenkins helps to automate the non-human part of software development process, with continuous integration and facilitating technical aspects of continuous delivery.
 
