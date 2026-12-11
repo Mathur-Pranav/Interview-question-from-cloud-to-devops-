@@ -46,7 +46,7 @@ Creating a Jenkinsfile, which is checked into source control, provides a number 
 3. Single source of truth for the Pipeline, which can be viewed and edited by multiple members of the project.
 
 
-# Part 1: 20 Technical Interview Questions and Answers
+#  20 Technical Interview Questions and Answers
 
 ## 1. What is Jenkins, and why is it used in DevOps?
 Answer: Jenkins is an open-source automation server commonly used to automate software build, test, and delivery workflows. In this session, we used Jenkins for Continuous Integration: it connected to a GitHub repository, compiled Java code, ran it, and triggered builds when new changes were detected.
